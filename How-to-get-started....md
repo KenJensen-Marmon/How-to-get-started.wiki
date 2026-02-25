@@ -4,7 +4,7 @@
   * NA Fabric Analytics
   * NA Azure Analytics
     * Here we'll have subfolders for e.g. ADF, SQL MI databases, etc.
-  * Global Fabric Analytics
+  * Global Fabric Analytics (for the Global DW)
   * ...
 
 # Agile-Light Framework for Data Engineering Teams
