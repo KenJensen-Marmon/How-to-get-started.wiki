@@ -1,10 +1,11 @@
 # Thoughts on high-level Repo organization
 
-* NA Fabric Analytics
-* NA Azure Analytics
-  * Here we'll have subfolders for e.g. ADF, SQL MI databases, etc.
-* Global Fabric Analytics
-* ...
+* MFT NA Analytics
+  * NA Fabric Analytics
+  * NA Azure Analytics
+    * Here we'll have subfolders for e.g. ADF, SQL MI databases, etc.
+  * Global Fabric Analytics
+  * ...
 
 # Agile-Light Framework for Data Engineering Teams
 
