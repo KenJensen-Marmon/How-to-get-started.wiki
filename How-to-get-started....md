@@ -15,6 +15,10 @@
   * Global Fabric Analytics (for the Global DW)
   * ...
 
+# Ownership of Repo and Projects
+
+Make sense this is Catherine as the overall owner of both repos and projects.
+
 # Agile-Light Framework for Data Engineering Teams
 
 ## Overview
