@@ -2,8 +2,16 @@
 
 * MFT NA Analytics
   * NA Fabric Analytics
+    * WS-ETL-Dev
+    * WS_BI_Ops_Dev
+    * WS_BI_Fin_Dev
+  * NA Power BI
+    * MFT_Dashboard_Dev
+    * ...
   * NA Azure Analytics
-    * Here we'll have subfolders for e.g. ADF, SQL MI databases, etc.
+    * ADF
+    * SQL MI databases
+    * ...
   * Global Fabric Analytics (for the Global DW)
   * ...
 
